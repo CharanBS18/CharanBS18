@@ -1,4 +1,4 @@
-<h1 align="center">[ RED_TEAM // CHARANBS18 ]</h1>
+<h1 align="center">[ CHARANBS18 ]</h1>
 
 <p align="center">
   <img alt="Red Team Operations Workstation Hero" src="redteam/banner/hero.svg" width="100%">
